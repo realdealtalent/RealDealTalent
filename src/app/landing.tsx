@@ -77,6 +77,13 @@ const TESTIMONIALS = [
     quote: `Imran is one of the most tenacious and hardworking recruiters I've partnered with. He consistently goes the extra mile to source strong, high-quality candidates and doesn't stop until he finds the right match. What truly sets him apart is the time he takes to deeply understand our business — our goals, our challenges, and our culture. Im approaches recruiting as a true business partner, not just a vendor.`,
   },
   {
+    name: "Ginger Teague",
+    role: "Director of Strategic Accounts · Mistras Group",
+    photo: "/Ginger%20Teague.jpeg",
+    type: "Candidate",
+    quote: `When Imran first reached out to me, I had no interest in speaking with a recruiter. However, his engaging personality, genuine approach, and dynamic energy quickly changed that. What truly sets Imran apart is his integrity and professionalism. He was incredibly knowledgeable about the company and opportunity he represented, supportive throughout the entire process, and most importantly, allowed me to make informed decisions without ever feeling pressured. Imran has a unique ability to build authentic relationships rooted in trust, transparency, and mutual respect. What began as a professional conversation ultimately led to not only a great career opportunity but also a genuine friendship. I have tremendous respect for Imran, both personally and professionally, and would wholeheartedly recommend him to anyone considering their next career move.`,
+  },
+  {
     name: "Clint Maners",
     role: "Gulf Regional Sales Manager · Industrial Inspection & Analysis",
     photo: "/Clint%20Maners.jpeg",
