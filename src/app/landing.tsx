@@ -305,7 +305,7 @@ export function LandingPage() {
             <li><a href="#about">About</a></li>
             <li><a href="#industries">Industries</a></li>
             <li><a href="#specialties">What We Recruit</a></li>
-            <li><a href="#contact" className="nav-cta">Let&apos;s Talk</a></li>
+            <li><a href="mailto:im@realdealtalent.com" className="nav-cta">Let&apos;s Talk</a></li>
           </ul>
           <button
             className={`hamburger${mobileMenuOpen ? " open" : ""}`}
@@ -329,7 +329,7 @@ export function LandingPage() {
         <a href="#about" onClick={() => setMobileMenuOpen(false)}>About</a>
         <a href="#industries" onClick={() => setMobileMenuOpen(false)}>Industries</a>
         <a href="#specialties" onClick={() => setMobileMenuOpen(false)}>What We Recruit</a>
-        <a href="#contact" onClick={() => setMobileMenuOpen(false)}>Let&apos;s Talk</a>
+        <a href="mailto:im@realdealtalent.com" onClick={() => setMobileMenuOpen(false)}>Let&apos;s Talk</a>
       </div>
 
       {/* HERO */}
@@ -591,7 +591,7 @@ export function LandingPage() {
               <h4>Connect</h4>
               <a href="https://www.linkedin.com/in/iwalji/" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a>
               <a href="https://www.linkedin.com/company/realdealtalent/" target="_blank" rel="noopener noreferrer">Company Page</a>
-              <a href="mailto:info@realdealtalent.com">Email Us</a>
+              <a href="mailto:im@realdealtalent.com">Email Us</a>
             </div>
           </div>
           <div className="footer-bottom">
