@@ -340,7 +340,7 @@ export function LandingPage() {
               <h1>Your next <em>game-changing</em> hire starts here.</h1>
               <p>Real Deal Talent places Sales &amp; Operations professionals with Industrial Services, Heavy Equipment, Manufacturing &amp; Distribution companies across the US &amp; Canada. No fluff. No runaround. Just results.</p>
               <div className="hero-buttons">
-                <a href="#contact" className="btn-primary">
+                <a href="mailto:im@realdealtalent.com" className="btn-primary">
                   Start a Search
                   <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/></svg>
                 </a>
