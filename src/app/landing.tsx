@@ -91,6 +91,13 @@ const TESTIMONIALS = [
     quote: `From a random phone call on a job opportunity that I eventually got, thanks to Imran and his negotiating skills. Imran is by far one of the best recruiters I've ever worked with. He does a great job of talking through things and helping prep throughout the process. It's been well over a year and we still talk on the regular just to ensure all is well. Highly recommend working with Imran and Real Deal Talent!`,
   },
   {
+    name: "James Smith",
+    role: "Western US Regional Operations Manager · Industrial Inspection & Analysis",
+    photo: "/James%20Smith.jpeg",
+    type: "Candidate",
+    quote: `I've worked with Imran since 2020, when he first introduced me to an opportunity in renewable energy. We stayed in touch as other operations roles came up, and most recently he represented me in the process that led to my accepting a regional leadership role with IIA. In recruiting, it can be hard to tell whether you're getting the whole story. With Imran, I never felt like I had to read between the lines. He was upfront about what the job would actually require, and he was clear about what he knew and what was still being worked out. Before interviews, he gave me useful context about the people I'd be meeting and the problems the company was hiring someone to solve. What I appreciated most was that he let me review how he planned to present my experience before sending it to the hiring team. If I clarified something, he listened and got it right. He was responsive, easy to work with, and followed through all the way to the offer and even helped me think through the transition afterward. I never once felt like he was spinning a tale and I felt completely comfortable and informed throughout the process. I'd work with Imran again without hesitation. If you're looking for a recruiter who will give you a straight answer and represent you accurately, I highly recommend him. Imran is truly a cut above the rest.`,
+  },
+  {
     name: "Connor Seebach",
     role: "British Columbia Regional Sales Manager · Industrial Inspection & Analysis/KOVA",
     photo: "/Connor%20Seebach.jpeg",
