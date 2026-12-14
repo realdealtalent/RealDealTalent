@@ -167,6 +167,13 @@ const TESTIMONIALS = [
     type: "Candidate",
     quote: `Imran is truly in a league of his own for recruiters. I've had many who talk a big game and make promises of what they can do. Imran just puts action in place. He gets to know you and what makes you motivated and finds the right place for you. He is a class act and I will recommend all who are looking to reach out to Imran first.`,
   },
+  {
+    name: "Rob Moulton",
+    role: "GTA Sr. Regional Sales Manager ·Industrial Inspection & Analysis",
+    photo: "/Rob%20Moulton.jpeg",
+    type: "Candidate",
+    quote: `I had an excellent experience working with Imran throughout the recruitment process for my position with IIA. From start to finish, he was professional, efficient, responsive, and genuinely helpful. Imran did a fantastic job coordinating everything and ensuring the entire process moved along smoothly. He was always quick to respond, kept things organized, and made what can sometimes be a complicated process feel seamless. I really appreciated his efforts and the support he provided throughout. I would highly recommend Imran to anyone looking for a recruiter who is professional, dedicated, and delivers an outstanding experience.`,
+  },
 ];
 
 export function LandingPage() {
