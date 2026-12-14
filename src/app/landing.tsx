@@ -105,6 +105,13 @@ const TESTIMONIALS = [
     quote: `I had an excellent experience working with Imran. Throughout the process, he was professional, responsive, and genuinely invested in finding the right fit for both the candidate and employer. Imran's communication was clear, and he provided valuable guidance every step of the way. I appreciated his attention to detail, and commitment to ensuring a smooth recruitment process. I would highly recommend Imran to anyone seeking career opportunities or recruitment support.`,
   },
   {
+    name: "Rob Moulton",
+    role: "GTA Sr. Regional Sales Manager · Industrial Inspection & Analysis",
+    photo: "/Rob%20Moulton.jpeg",
+    type: "Candidate",
+    quote: `I had an excellent experience working with Imran throughout the recruitment process for my position with IIA. From start to finish, he was professional, efficient, responsive, and genuinely helpful. Imran did a fantastic job coordinating everything and ensuring the entire process moved along smoothly. He was always quick to respond, kept things organized, and made what can sometimes be a complicated process feel seamless. I really appreciated his efforts and the support he provided throughout. I would highly recommend Imran to anyone looking for a recruiter who is professional, dedicated, and delivers an outstanding experience.`,
+  },
+  {
     name: "Amanda Wright",
     role: "Texas Sales Executive · Mistras Group",
     photo: "/Amanda%20Wright.jpg",
@@ -159,20 +166,6 @@ const TESTIMONIALS = [
     photo: "/John%20Kissel.jpg",
     type: "Candidate",
     quote: `I cannot recommend Imran Walji highly enough. Working with him during my job search was one of the best professional experiences I've had. From day one, he was transparent, honest, and incredibly thorough throughout the entire process. He prepared me for every interview, every response, and every step along the way, which gave me a level of confidence I honestly hadn't experienced before with recruiters. What truly separates him from others is that he is completely upfront about the company, the opportunity, and the expectations. There are no surprises, no sales pitch, just honest guidance and professional insight.`,
-  },
-  {
-    name: "Steve Gunter",
-    role: "Sales Manager · John Crane",
-    photo: "/Steve%20Gunter.jpg",
-    type: "Candidate",
-    quote: `Imran is truly in a league of his own for recruiters. I've had many who talk a big game and make promises of what they can do. Imran just puts action in place. He gets to know you and what makes you motivated and finds the right place for you. He is a class act and I will recommend all who are looking to reach out to Imran first.`,
-  },
-  {
-    name: "Rob Moulton",
-    role: "GTA Sr. Regional Sales Manager ·Industrial Inspection & Analysis",
-    photo: "/Rob%20Moulton.jpeg",
-    type: "Candidate",
-    quote: `I had an excellent experience working with Imran throughout the recruitment process for my position with IIA. From start to finish, he was professional, efficient, responsive, and genuinely helpful. Imran did a fantastic job coordinating everything and ensuring the entire process moved along smoothly. He was always quick to respond, kept things organized, and made what can sometimes be a complicated process feel seamless. I really appreciated his efforts and the support he provided throughout. I would highly recommend Imran to anyone looking for a recruiter who is professional, dedicated, and delivers an outstanding experience.`,
   },
 ];
 
