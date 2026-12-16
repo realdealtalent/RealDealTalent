@@ -483,7 +483,7 @@ export function LandingPage() {
                   <span className="value-number">02</span>
                   <div>
                     <div className="value-title">Deep Industry Knowledge</div>
-                    <div className="value-desc">NDT, SIPA, ILI, TICC, pipeline integrity, heavy equipment &mdash; I speak the language because I&apos;ve lived in these spaces for nearly a decade.</div>
+                    <div className="value-desc">NDT, SIPA, ILI, TICC, pipeline integrity, heavy equipment &mdash; I speak the language because I&apos;ve lived in these spaces for a decade.</div>
                   </div>
                 </li>
                 <li>
