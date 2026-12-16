@@ -93,7 +93,7 @@ const TESTIMONIALS = [
   },
   {
     name: "Roderick Brooks",
-    role: "DMV Account Manager · Koppl, a Division of ISS",
+    role: "DMV Account Manager · Koppl, a division of ISS",
     photo: "/Roderick%20Brooks.jpeg",
     type: "Candidate",
     quote: `I want to sincerely thank Imran for the role he played in helping me take the next step in my professional career. From our initial conversations throughout the recruitment process, he demonstrated genuine interest in understanding my background, experience, and career goals. What stood out most was his professionalism, communication, transparency, and willingness to stay engaged throughout the process. Imran didn't just approach it as filling a position; he took the time to understand where I wanted to go professionally and helped connect me with an opportunity that aligned with those goals. His efforts played a significant role in helping me transition to Industrial Specialty Services (ISS) and Koppl Pipeline Services. I'm grateful for the opportunity and excited about the doors this new chapter has opened. I would absolutely recommend Imran to anyone looking for a recruiter who genuinely invests in people, builds relationships, and follows through. A big thank you to Imran for believing in me, advocating for me, and helping make this opportunity a reality. I truly appreciate him!`,
