@@ -575,10 +575,11 @@ section { padding: 48px 0; scroll-margin-top: 72px; }
   max-width: 160px;
 }
 
-/* 1.5:1 ratio logo */
+/* Light gray artwork: higher opacity so it matches the other logos */
 .client-logo--kova {
-  height: 90px;
-  max-width: 135px;
+  height: 46px;
+  max-width: 150px;
+  opacity: 0.9;
 }
 
 .client-logo-link--multiply {
@@ -594,7 +595,7 @@ section { padding: 48px 0; scroll-margin-top: 72px; }
 @media (max-width: 767px) {
   .client-logo { height: 36px; max-width: 140px; }
   .client-logo--tall { height: 48px; }
-  .client-logo--kova { height: 52px; }
+  .client-logo--kova { height: 34px; }
   .client-logo--lg { height: 64px; max-width: 64px; }
 }
 

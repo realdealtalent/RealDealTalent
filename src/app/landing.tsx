@@ -9,7 +9,7 @@ const LOGO_SRC = "/logo.png";
 const CLIENT_LOGOS = [
   { src: "/Mistras%20Logo.png",                      alt: "Mistras Group",                  cls: "" },
   { src: "/IIA%20Logo.png",                           alt: "Industrial Inspection & Analysis", cls: "" },
-  { src: "/Kova%20Engineering%20Logo.png",            alt: "Kova Engineering",               cls: "client-logo--kova", linkCls: "client-logo-link--multiply" },
+  { src: "/Kova%20Engineering%20Logo%20Cropped.png",  alt: "Kova Engineering",               cls: "client-logo--kova", linkCls: "client-logo-link--multiply" },
   { src: "/ISS%20Logo.png",                           alt: "Industrial Specialty Services",  cls: "client-logo--tall" },
   { src: "/Koppl%20Logo.png",                         alt: "Koppl Pipeline Services",        cls: "client-logo--lg" },
   { src: "/Industrial%20Matrix%20Logo.svg",           alt: "Industrial Matrix",             cls: "" },
