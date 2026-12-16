@@ -357,7 +357,7 @@ export function LandingPage() {
             <div className="hero-visual fade-up" style={{ transitionDelay: "0.15s" }}>
               <div className="hero-card">
                 <div className="hero-stat">
-                  <div className="hero-stat-number">9+</div>
+                  <div className="hero-stat-number">10+</div>
                   <div className="hero-stat-label">Years of headhunting in industrial markets</div>
                 </div>
                 <div className="hero-stat">
