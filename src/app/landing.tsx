@@ -11,6 +11,7 @@ const CLIENT_LOGOS = [
   { src: "/IIA%20Logo.png",                           alt: "Industrial Inspection & Analysis", cls: "" },
   { src: "/Kova%20Engineering%20Logo.png",            alt: "Kova Engineering",               cls: "client-logo--kova", linkCls: "client-logo-link--multiply" },
   { src: "/ISS%20Logo.png",                           alt: "Industrial Specialty Services",  cls: "client-logo--tall" },
+  { src: "/Koppl%20Logo.png",                         alt: "Koppl Pipeline Services",        cls: "client-logo--lg" },
   { src: "/Industrial%20Matrix%20Logo.svg",           alt: "Industrial Matrix",             cls: "" },
   { src: "/DarkVision%20Logo.webp",                   alt: "DarkVision",                     cls: "" },
   { src: "/PUPCO%20Logo.webp",                        alt: "PUPCO",                          cls: "" },
@@ -84,6 +85,20 @@ const TESTIMONIALS = [
     quote: `When Imran first reached out to me, I had no interest in speaking with a recruiter. However, his engaging personality, genuine approach, and dynamic energy quickly changed that. What truly sets Imran apart is his integrity and professionalism. He was incredibly knowledgeable about the company and opportunity he represented, supportive throughout the entire process, and most importantly, allowed me to make informed decisions without ever feeling pressured. Imran has a unique ability to build authentic relationships rooted in trust, transparency, and mutual respect. What began as a professional conversation ultimately led to not only a great career opportunity but also a genuine friendship. I have tremendous respect for Imran, both personally and professionally, and would wholeheartedly recommend him to anyone considering their next career move.`,
   },
   {
+    name: "Rob Moulton",
+    role: "GTA Sr. Regional Sales Manager · Industrial Inspection & Analysis",
+    photo: "/Rob%20Moulton.jpeg",
+    type: "Candidate",
+    quote: `I had an excellent experience working with Imran throughout the recruitment process for my position with IIA. From start to finish, he was professional, efficient, responsive, and genuinely helpful. Imran did a fantastic job coordinating everything and ensuring the entire process moved along smoothly. He was always quick to respond, kept things organized, and made what can sometimes be a complicated process feel seamless. I really appreciated his efforts and the support he provided throughout. I would highly recommend Imran to anyone looking for a recruiter who is professional, dedicated, and delivers an outstanding experience.`,
+  },
+  {
+    name: "Roderick Brooks",
+    role: "DMV Account Manager · Koppl, a Division of ISS",
+    photo: "/Roderick%20Brooks.jpeg",
+    type: "Candidate",
+    quote: `I want to sincerely thank Imran for the role he played in helping me take the next step in my professional career. From our initial conversations throughout the recruitment process, he demonstrated genuine interest in understanding my background, experience, and career goals. What stood out most was his professionalism, communication, transparency, and willingness to stay engaged throughout the process. Imran didn't just approach it as filling a position; he took the time to understand where I wanted to go professionally and helped connect me with an opportunity that aligned with those goals. His efforts played a significant role in helping me transition to Industrial Specialty Services (ISS) and Koppl Pipeline Services. I'm grateful for the opportunity and excited about the doors this new chapter has opened. I would absolutely recommend Imran to anyone looking for a recruiter who genuinely invests in people, builds relationships, and follows through. A big thank you to Imran for believing in me, advocating for me, and helping make this opportunity a reality. I truly appreciate him!`,
+  },
+  {
     name: "Clint Maners",
     role: "Gulf Regional Sales Manager · Industrial Inspection & Analysis",
     photo: "/Clint%20Maners.jpeg",
@@ -103,13 +118,6 @@ const TESTIMONIALS = [
     photo: "/Connor%20Seebach.jpeg",
     type: "Candidate",
     quote: `I had an excellent experience working with Imran. Throughout the process, he was professional, responsive, and genuinely invested in finding the right fit for both the candidate and employer. Imran's communication was clear, and he provided valuable guidance every step of the way. I appreciated his attention to detail, and commitment to ensuring a smooth recruitment process. I would highly recommend Imran to anyone seeking career opportunities or recruitment support.`,
-  },
-  {
-    name: "Rob Moulton",
-    role: "GTA Sr. Regional Sales Manager · Industrial Inspection & Analysis",
-    photo: "/Rob%20Moulton.jpeg",
-    type: "Candidate",
-    quote: `I had an excellent experience working with Imran throughout the recruitment process for my position with IIA. From start to finish, he was professional, efficient, responsive, and genuinely helpful. Imran did a fantastic job coordinating everything and ensuring the entire process moved along smoothly. He was always quick to respond, kept things organized, and made what can sometimes be a complicated process feel seamless. I really appreciated his efforts and the support he provided throughout. I would highly recommend Imran to anyone looking for a recruiter who is professional, dedicated, and delivers an outstanding experience.`,
   },
   {
     name: "Amanda Wright",
